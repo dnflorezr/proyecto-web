@@ -8,4 +8,11 @@
     <h1>Bienvenido</h1>
     <p>Este es mi primer proyecto con control de versiones.</p>
 </body>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="acerca.html">Acerca de</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
 </html>
